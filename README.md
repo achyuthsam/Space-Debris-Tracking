@@ -35,3 +35,5 @@ python -m pip install opencv-python numpy ultralytics
 ```bash
 python live_webcam.py --detector yolo --weights best.pt
 ```
+
+https://github.com/achyuthsam/Space-Debris-Tracking/issues/1#issue-7031705821
