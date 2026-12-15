@@ -35,5 +35,5 @@ python -m pip install opencv-python numpy ultralytics
 ```bash
 python live_webcam.py --detector yolo --weights best.pt
 ```
-
+## Debris tracking demo on pre-generated video (OpenCV)
 https://github.com/user-attachments/assets/7d034642-f9a3-4c08-a014-17d5d985c6a4
