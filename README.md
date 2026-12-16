@@ -44,6 +44,7 @@ python live_webcam.py --source 0 --detector color --hsv-low 0,0,0 --hsv-high 179
 (The '--hsv-low 0,0,0 --hsv-high 179,255,60 --no-tune' section is optional, automatically configuring HSV sliders to detect black. HSV sliders can be adjusted after running as well.)
 
 There are 2 modes in running the program:
+
 1) OpenCV
 2) YOLOv8 (Deep learning model)
 
