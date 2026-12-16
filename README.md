@@ -69,3 +69,7 @@ https://github.com/user-attachments/assets/3b1a3a1a-3209-469d-8d34-928377394a23
 (Note that OpenCV also works on webcam feed, but would require, for example, a completely white background to reliably capture only black objects)
 
 For any webcam testing, the YOLOv8 model currently only recognizes black, round objects as debris (was only trained on this object so far).
+
+(For webcam testing, the YOLOv8 model currently recognises only black, round objects as debris, as it has been trained on a limited dataset containing this object type.)
+
+(In the live demo, the model briefly detects my shirt as debris. This is a limitation of the training dataset, which has limited variation. Training with a more diverse dataset based on the final debris models should improve detection reliability.)
