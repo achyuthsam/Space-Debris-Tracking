@@ -48,7 +48,7 @@ There are 2 modes in running the program:
     2) YOLOv8 (Deep learning model)
 
 ## OpenCV
-HSV color sliders are adjusted to ensure objects of a single color are detected (Cannot reliably detect complex multi-colored models). Most performant and captures the entire object's (debris) geometry.
+A computer-vision library. HSV color sliders are adjusted to ensure objects of a single color are detected (Cannot reliably detect complex multi-colored models). Most performant and captures almost the entire object's (debris) geometry.
 
 ## YOLOv8
 A Deep-Learning model which is trained on images of the debris. Bounding boxes are created around the object, hence it may include parts of background (Ex: hands) as it doesn't capture the entire geometry. With enough training this becomes less of an issue. Lower performance option (at the moment) due to its complexity.
