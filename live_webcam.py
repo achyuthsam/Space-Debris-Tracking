@@ -17,7 +17,7 @@ import torch
 import cv2
 import numpy as np
 
-from debris_tracker_v3_mac import Track, associate, YoloDetector
+from debris_tracker_v3 import Track, associate, YoloDetector
 from neo_data import fetch_neos, sim_delta_v
 
 

@@ -22,7 +22,7 @@ from collections import deque
 import cv2
 import numpy as np
 
-from debris_tracker_v3_mac import Track, associate, YoloDetector
+from debris_tracker_v3 import Track, associate, YoloDetector
 
 
 def draw_text(frame, text, y, color=(235, 235, 235)):

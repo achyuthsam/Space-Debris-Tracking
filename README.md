@@ -37,3 +37,8 @@ python live_webcam.py --detector yolo --weights best.pt
 ```
 ## Debris tracking demo on pre-generated video (OpenCV)
 https://github.com/user-attachments/assets/7d034642-f9a3-4c08-a014-17d5d985c6a4
+
+## Debris tracking demo on live webcam feed (YOLOv8)
+https://github.com/user-attachments/assets/3b1a3a1a-3209-469d-8d34-928377394a23
+
+(Note that OpenCV also works on webcam feed, but would require, for example, a completely white background to reliably capture only black objects)
